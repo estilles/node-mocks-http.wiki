@@ -1,1 +1,3 @@
-Welcome to the node-mocks-http wiki!
+![nmh logo](images/nmh-logo-200x132.png)
+
+# Coming soon!
